@@ -16,7 +16,7 @@
 </p>
 
 <!-- ================= HERO RIGHT GIF ================= -->
-<img align="right" width="300" alt="Peter Griffin opening the blinds" src="assets/peter-blinds.gif"/>
+<img align="right" width="300" alt="Peter Griffin opening the blinds" src="assets/peter-blinds.webp"/>
 
 <!-- ================= INTRO ================= -->
 ### Hello 👋, I'm [Lorenzo](https://lorenzo.loconsole.eu), a.k.a. suntan6z
