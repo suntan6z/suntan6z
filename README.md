@@ -44,7 +44,7 @@ At home I run a **homelab** 🖥️ of Linux VMs on UTM, with self-hosted servic
 **Miscellaneous:**
 - 🔭 Currently running: **Calnode** (self-hosted Calendly-style booking) and **Litlyx** (analytics for my site), exposed via **Nginx Proxy Manager** + DDNS, with **AdGuard Home** keeping the network clean
 - 🕹️ Things I built:
-  - 🌐 [lorenzo.loconsole.eu](https://lorenzo.loconsole.eu): my personal site, built with **Hugo** + TypeScript and deployed by **GitHub Actions** ([repo](https://github.com/suntan6z/hugo-site))
+  - 🌐 [lorenzo.loconsole.eu](https://lorenzo.loconsole.eu): my personal site, built with **Hugo** + TypeScript and deployed by **StaticHost** ([repo](https://github.com/suntan6z/personal-site))
   - 🏠 [loconsole.eu](https://loconsole.eu): a home for the Loconsole family name, built with **Astro**
   - 🎮 [git-game](https://git-game.statichost.page): an online game to learn Git
   - 🍽️ [La Taverne Royale](https://lathavren.statichost.page): restaurant website, CNAM 2026 course project
